@@ -9,8 +9,8 @@ I enjoy building full-stack web applications, data-driven analytical dashboards,
 ### 🚀 Featured Projects
 * **[PrintSphere](https://github.com/Ravimal201/PrintSphere)** — Full-stack e-commerce and custom 3D apparel platform. *My Role:* Engineered the Admin dashboard, real-time revenue and inventory analytics, executive decision-support modules and contributed to the real-time 3D customization system. 
 * **[Lanka-Transit](https://github.com/ruvini-kanchana/Lanka-Transit)** — Web-based bus reservation platform built with PHP, JavaScript, and MySQL. *My Role:* Built the visual gender-coded seat selection map, lady-seat allocation rules, Online Seat Booking,  Online payment integration, and PDF e-receipt generator.
-* **[Feasto — Food Ordering & Delivery Tracking System](https://github.com/Abinath7/Feasto-Food-Ordering-and-Delivery-Tracking-System)** — End-to-end online food ordering and real-time delivery tracking web application. *My Role:* developed the menu management, stock tracking, and delivery staff management modules.
-* **FitNote** *(Group Project)* — Cross-platform health and habit tracking mobile application (React Native, TypeScript, Firebase) for steps, hydration, sleep, and medication reminders; *My Role:* designed and built the water intake tracking screen with daily hydration goal progress and summaries.
+* **[Feasto — Food Ordering & Delivery Tracking System](https://github.com/Abinath7/Feasto-Food-Ordering-and-Delivery-Tracking-System)** — End-to-end online food ordering and real-time delivery tracking web application. *My Role:* Developed the menu management, stock tracking, and delivery staff management modules.
+* **FitNote** *(Group Project)* — Cross-platform health and habit tracking mobile application (React Native, TypeScript, Firebase) for steps, hydration, sleep, and medication reminders; *My Role:* Designed and built the water intake tracking screen with daily hydration goal progress and summaries.
 ---
 
 ### 🔬 Currently Working On
